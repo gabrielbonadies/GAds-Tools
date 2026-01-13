@@ -1,0 +1,5 @@
+{
+  "name": "Google Ads Audit Tool",
+  "description": "A forensic audit tool for Google Ads accounts using Gemini 3 Pro to identify wasted spend and growth levers.",
+  "requestFramePermissions": []
+}
